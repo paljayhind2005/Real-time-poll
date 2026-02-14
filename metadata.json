@@ -1,0 +1,5 @@
+{
+  "name": "Real-Time Poll Rooms",
+  "description": "A high-performance real-time polling application with fairness mechanisms, visual analytics, and persistent poll storage.",
+  "requestFramePermissions": []
+}
